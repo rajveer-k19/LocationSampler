@@ -26,7 +26,7 @@ The app uses `CLLocationManager` through a shared `LocationManager` object. It s
 3. Build and run the app.
 4. Allow location access when prompted.
 
-For the best location behavior, run the app on a physical device or configure a simulated location in Xcode.
+For the best location behaviour, run the app on a physical device or configure a simulated location in Xcode.
 
 ## Notes
 
